@@ -1,0 +1,1 @@
+Desenvolvimento de um site institucional responsivo para a hamburgueria fictícia Java&Burger, com apresentação da marca, cardápio digital (hambúrgueres, acompanhamentos, sobremesas e bebidas), depoimentos de clientes e informações de contato. O projeto foi implementado com HTML, CSS e JavaScript vanilla, sem frameworks ou bibliotecas externas.
